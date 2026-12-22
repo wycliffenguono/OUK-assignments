@@ -1,0 +1,12 @@
+{
+  "rows":3730,
+  "total_sales":241665.0,
+  "avg_order_value":64.79,
+  "date_range":[
+    "2025-01-01",
+    "2026-11-30"
+  ],
+  "top_category":"Home",
+  "top_product":"Water Bottle",
+  "customer_age_mean":36.9
+}

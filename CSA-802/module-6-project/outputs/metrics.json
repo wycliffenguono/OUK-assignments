@@ -1,0 +1,26 @@
+{
+  "best_model": "RandomForest",
+  "train_rows": 4634,
+  "test_rows": 210,
+  "split_date": "2026-10-31",
+  "results": {
+    "LinearRegression": {
+      "mae": 31.0014,
+      "rmse": 47.9967
+    },
+    "RandomForest": {
+      "mae": 29.9757,
+      "rmse": 44.6671
+    },
+    "GradientBoosting": {
+      "mae": 29.254,
+      "rmse": 45.7397
+    }
+  },
+  "cv_rmse_folds": [
+    52.3898,
+    49.1452,
+    21.635
+  ],
+  "cv_rmse_mean": 41.0567
+}

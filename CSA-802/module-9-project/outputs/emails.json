@@ -1,0 +1,16 @@
+[
+  {
+    "id": "msg_fbdb1eb259",
+    "to": "jane@example.com",
+    "subject": "Order ORD-7B6A8CAC confirmed",
+    "body": "Thank you. Order ORD-7B6A8CAC for 2 x Wireless Mouse is confirmed. Total: 50.0.",
+    "time": "2026-12-21T13:57:52.771913"
+  },
+  {
+    "id": "msg_f0df52aef5",
+    "to": "fail@example.com",
+    "subject": "Order ORD-B13D47DC confirmed",
+    "body": "Thank you. Order ORD-B13D47DC for 1 x Lamp is confirmed. Total: 30.0.",
+    "time": "2026-12-21T13:58:40.656465"
+  }
+]

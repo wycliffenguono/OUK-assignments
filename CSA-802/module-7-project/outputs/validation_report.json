@@ -1,0 +1,158 @@
+{
+  "students_by_department": [
+    {
+      "student": "http://example.org/data/student/1",
+      "name": "Amina Wanjiru",
+      "department": "Computer Science"
+    },
+    {
+      "student": "http://example.org/data/student/2",
+      "name": "Brian Otieno",
+      "department": "Computer Science"
+    },
+    {
+      "student": "http://example.org/data/student/3",
+      "name": "Cynthia Muthoni",
+      "department": "Business Administration"
+    },
+    {
+      "student": "http://example.org/data/student/4",
+      "name": "David Kiptoo",
+      "department": "Electrical Engineering"
+    },
+    {
+      "student": "http://example.org/data/student/5",
+      "name": "Esther Njeri",
+      "department": "Business Administration"
+    },
+    {
+      "student": "http://example.org/data/student/6",
+      "name": "Felix Omondi",
+      "department": "Electrical Engineering"
+    }
+  ],
+  "average_score_by_course": [
+    {
+      "courseCode": "BA110",
+      "title": "Principles of Management",
+      "avgScore": "89.5",
+      "students": "2"
+    },
+    {
+      "courseCode": "CS101",
+      "title": "Introduction to Programming",
+      "avgScore": "71.5",
+      "students": "2"
+    },
+    {
+      "courseCode": "CS205",
+      "title": "Databases",
+      "avgScore": "78.5",
+      "students": "2"
+    },
+    {
+      "courseCode": "EE120",
+      "title": "Circuit Analysis",
+      "avgScore": "71.5",
+      "students": "2"
+    }
+  ],
+  "student_course_scores": [
+    {
+      "name": "Amina Wanjiru",
+      "courseCode": "CS101",
+      "title": "Introduction to Programming",
+      "score": "78"
+    },
+    {
+      "name": "Amina Wanjiru",
+      "courseCode": "CS205",
+      "title": "Databases",
+      "score": "85"
+    },
+    {
+      "name": "Brian Otieno",
+      "courseCode": "CS101",
+      "title": "Introduction to Programming",
+      "score": "65"
+    },
+    {
+      "name": "Brian Otieno",
+      "courseCode": "CS205",
+      "title": "Databases",
+      "score": "72"
+    },
+    {
+      "name": "Cynthia Muthoni",
+      "courseCode": "BA110",
+      "title": "Principles of Management",
+      "score": "88"
+    },
+    {
+      "name": "David Kiptoo",
+      "courseCode": "EE120",
+      "title": "Circuit Analysis",
+      "score": "74"
+    },
+    {
+      "name": "Esther Njeri",
+      "courseCode": "BA110",
+      "title": "Principles of Management",
+      "score": "91"
+    },
+    {
+      "name": "Felix Omondi",
+      "courseCode": "EE120",
+      "title": "Circuit Analysis",
+      "score": "69"
+    }
+  ],
+  "validation": [
+    {
+      "check": "Students per department (SPARQL vs PostgreSQL)",
+      "match": true,
+      "sparql": {
+        "Computer Science": 2,
+        "Business Administration": 2,
+        "Electrical Engineering": 2
+      },
+      "source": {
+        "Business Administration": 2,
+        "Computer Science": 2,
+        "Electrical Engineering": 2
+      }
+    },
+    {
+      "check": "Enrollments per course (SPARQL vs XML)",
+      "match": true,
+      "sparql": {
+        "CS101": 2,
+        "CS205": 2,
+        "BA110": 2,
+        "EE120": 2
+      },
+      "source": {
+        "CS101": 2,
+        "CS205": 2,
+        "BA110": 2,
+        "EE120": 2
+      }
+    },
+    {
+      "check": "Average score per course (SPARQL vs CSV)",
+      "match": true,
+      "sparql": {
+        "CS101": 71.5,
+        "CS205": 78.5,
+        "BA110": 89.5,
+        "EE120": 71.5
+      },
+      "source": {
+        "BA110": 89.5,
+        "CS101": 71.5,
+        "CS205": 78.5,
+        "EE120": 71.5
+      }
+    }
+  ]
+}

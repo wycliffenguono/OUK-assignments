@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<university>
+  <courses>
+    <course code="CS101" title="Introduction to Programming" credits="3" department="CS"/>
+    <course code="CS205" title="Databases" credits="3" department="CS"/>
+    <course code="BA110" title="Principles of Management" credits="2" department="BA"/>
+    <course code="EE120" title="Circuit Analysis" credits="4" department="EE"/>
+  </courses>
+  <enrollments>
+    <enrollment id="E1" student="1" course="CS101" semester="2026-S1" date="2026-01-15"/>
+    <enrollment id="E2" student="1" course="CS205" semester="2026-S1" date="2026-01-16"/>
+    <enrollment id="E3" student="2" course="CS101" semester="2026-S1" date="2026-01-15"/>
+    <enrollment id="E4" student="2" course="CS205" semester="2026-S1" date="2026-01-17"/>
+    <enrollment id="E5" student="3" course="BA110" semester="2026-S1" date="2026-01-18"/>
+    <enrollment id="E6" student="4" course="EE120" semester="2026-S1" date="2026-01-15"/>
+    <enrollment id="E7" student="5" course="BA110" semester="2026-S1" date="2026-01-19"/>
+    <enrollment id="E8" student="6" course="EE120" semester="2026-S1" date="2026-01-20"/>
+  </enrollments>
+</university>

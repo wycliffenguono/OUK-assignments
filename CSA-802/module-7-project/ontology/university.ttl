@@ -1,0 +1,45 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix uni: <http://example.org/university#> .
+
+uni:UniversityOntology a owl:Ontology ;
+    rdfs:label "University Data Integration Ontology" ;
+    rdfs:comment "Domain ontology used to integrate student, course, enrollment and grade data." .
+
+# Classes
+uni:Person a owl:Class .
+uni:Student a owl:Class ; rdfs:subClassOf uni:Person .
+uni:Department a owl:Class .
+uni:Course a owl:Class .
+uni:Enrollment a owl:Class .
+
+# Object properties
+uni:studiesIn a owl:ObjectProperty ;
+    rdfs:domain uni:Student ; rdfs:range uni:Department .
+uni:offeredBy a owl:ObjectProperty ;
+    rdfs:domain uni:Course ; rdfs:range uni:Department .
+uni:enrolledIn a owl:ObjectProperty ;
+    rdfs:domain uni:Student ; rdfs:range uni:Course .
+uni:hasEnrollment a owl:ObjectProperty ;
+    rdfs:domain uni:Student ; rdfs:range uni:Enrollment .
+uni:enrollmentCourse a owl:ObjectProperty ;
+    rdfs:domain uni:Enrollment ; rdfs:range uni:Course .
+uni:enrollmentStudent a owl:ObjectProperty ;
+    rdfs:domain uni:Enrollment ; rdfs:range uni:Student .
+
+# Datatype properties
+uni:studentId a owl:DatatypeProperty ; rdfs:domain uni:Student ; rdfs:range xsd:integer .
+uni:fullName a owl:DatatypeProperty ; rdfs:domain uni:Student ; rdfs:range xsd:string .
+uni:email a owl:DatatypeProperty ; rdfs:domain uni:Student ; rdfs:range xsd:string .
+uni:yearOfStudy a owl:DatatypeProperty ; rdfs:domain uni:Student ; rdfs:range xsd:integer .
+uni:city a owl:DatatypeProperty ; rdfs:domain uni:Student ; rdfs:range xsd:string .
+uni:departmentCode a owl:DatatypeProperty ; rdfs:domain uni:Department ; rdfs:range xsd:string .
+uni:departmentName a owl:DatatypeProperty ; rdfs:domain uni:Department ; rdfs:range xsd:string .
+uni:courseCode a owl:DatatypeProperty ; rdfs:domain uni:Course ; rdfs:range xsd:string .
+uni:courseTitle a owl:DatatypeProperty ; rdfs:domain uni:Course ; rdfs:range xsd:string .
+uni:credits a owl:DatatypeProperty ; rdfs:domain uni:Course ; rdfs:range xsd:integer .
+uni:semester a owl:DatatypeProperty ; rdfs:domain uni:Enrollment ; rdfs:range xsd:string .
+uni:score a owl:DatatypeProperty ; rdfs:domain uni:Enrollment ; rdfs:range xsd:integer .
+uni:enrolledOn a owl:DatatypeProperty ; rdfs:domain uni:Enrollment ; rdfs:range xsd:date .

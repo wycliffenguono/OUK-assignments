@@ -1,0 +1,10 @@
+product_id,product_name,category,unit_price,stock,rating
+101,Wireless Mouse,Electronics,25.0,120,4.3
+102,Mechanical Keyboard,Electronics,85.0,60,4.6
+103,USB-C Hub,Electronics,-40.0,80,4.1
+104,Desk Lamp,Home,30.0,90,4.4
+105,Coffee Maker,Home,120.0,35,
+106,Running Shoes,Fashion,70.0,50,4.2
+107,Backpack,Fashion,45.0,70,4.5
+108,Water Bottle,Sports,15.0,200,4.0
+101,Wireless Mouse,Electronics,25.0,120,4.3
