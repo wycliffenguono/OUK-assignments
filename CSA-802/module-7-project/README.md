@@ -36,7 +36,7 @@ uvicorn app:app --port 8017
 - `GET /api/query` is `POST /api/query` with JSON `{"sparql": "SELECT ..."}`.
 - `GET /api/validation`
 
-## Protégé steps
+## Protege steps
 
 1. Open `ontology/university.ttl` in Protege (File > Open, Turtle format).
 2. Check classes and properties in the Class and Property tabs.
